@@ -202,9 +202,9 @@ git push -u origin main
 4. Refresh the page. Check the file structure, the README and all four images, then copy the repository URL.
 
 ## Author Details
-- **GitHub Username:** YOUR_GITHUB_USERNAME
+- **GitHub Username:** M-AnasShahzad
 - **GitHub Repository URL:** YOUR_GITHUB_REPOSITORY_URL
-- **Email Address:** YOUR_EMAIL_ADDRESS
+- **Email Address:** anasshahzad590@gmail.com
 
 ## Future Improvements
 Permanent storage (JSON or SQLite), deadlines, priorities, CSV export and a graphical interface.
