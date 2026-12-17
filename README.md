@@ -203,7 +203,7 @@ git push -u origin main
 
 ## Author Details
 - **GitHub Username:** M-AnasShahzad
-- **GitHub Repository URL:** YOUR_GITHUB_REPOSITORY_URL
+- **GitHub Repository URL:** https://github.com/M-AnasShahzad/python-cli-task-manager/tree/main
 - **Email Address:** anasshahzad590@gmail.com
 
 ## Future Improvements
