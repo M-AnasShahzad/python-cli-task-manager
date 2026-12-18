@@ -205,6 +205,8 @@ git push -u origin main
 - **GitHub Username:** M-AnasShahzad
 - **GitHub Repository URL:** https://github.com/M-AnasShahzad/python-cli-task-manager/tree/main
 - **Email Address:** anasshahzad590@gmail.com
+- **Project Structure:** https://gitdiagram.com/M-AnasShahzad/python-cli-task-manager/tree/main
+- **Project Context:** https://gitingest.com/M-AnasShahzad/python-cli-task-manager/tree/main
 
 ## Future Improvements
 Permanent storage (JSON or SQLite), deadlines, priorities, CSV export and a graphical interface.
